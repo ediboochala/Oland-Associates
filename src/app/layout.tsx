@@ -3,6 +3,7 @@ import type { ReactNode } from 'react'
 import './globals.css'
 import { ThemeProvider } from '@/lib/theme-context'
 import WhatsAppFloat from '@/components/ui/WhatsAppFloat'
+import Preloader from '@/components/ui/Preloader'
 
 export const metadata: Metadata = {
   title: 'Oland Associates Enterprises — Infrastructure & Energy Solutions',
@@ -20,6 +21,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en" data-theme="dark">
       <body>
         <ThemeProvider>
+          <Preloader />
           {children}
           <WhatsAppFloat />
         </ThemeProvider>
